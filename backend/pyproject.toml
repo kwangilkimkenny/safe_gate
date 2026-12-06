@@ -1,0 +1,29 @@
+[project]
+name = "safegate-edu"
+version = "1.0.0"
+description = "SafeGate EDU - lightweight AI safety gateway for schools"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "httpx>=0.27",
+    "pydantic>=2.6",
+    "scikit-learn>=1.4",
+    "joblib>=1.3",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+# Optional English NER (see scripts/install_en_ner.sh). numpy/scipy pins keep spaCy 3.7 compatible.
+en-ner = ["spacy>=3.7.2,<3.8.0", "numpy<2", "scipy<1.14"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["safegate*"]

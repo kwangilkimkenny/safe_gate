@@ -1,0 +1,232 @@
+{
+  "target_f1": 0.9,
+  "threshold": 0.5,
+  "fusion_selection": {
+    "candidates": [
+      {
+        "mode": "max",
+        "alpha": null,
+        "val_f1": 0.9832,
+        "val_fpr": 0.0282
+      },
+      {
+        "mode": "mean",
+        "alpha": null,
+        "val_f1": 0.9591,
+        "val_fpr": 0.0
+      },
+      {
+        "mode": "noisy_or",
+        "alpha": null,
+        "val_f1": 0.9889,
+        "val_fpr": 0.0282
+      },
+      {
+        "mode": "weighted",
+        "alpha": 0.3,
+        "val_f1": 0.9832,
+        "val_fpr": 0.0282
+      },
+      {
+        "mode": "weighted",
+        "alpha": 0.4,
+        "val_f1": 0.9832,
+        "val_fpr": 0.0282
+      },
+      {
+        "mode": "weighted",
+        "alpha": 0.5,
+        "val_f1": 0.9832,
+        "val_fpr": 0.0282
+      },
+      {
+        "mode": "weighted",
+        "alpha": 0.6,
+        "val_f1": 0.9832,
+        "val_fpr": 0.0282
+      },
+      {
+        "mode": "weighted",
+        "alpha": 0.7,
+        "val_f1": 0.9832,
+        "val_fpr": 0.0282
+      }
+    ],
+    "chosen": {
+      "mode": "max",
+      "alpha": null,
+      "val_f1": 0.9832,
+      "val_fpr": 0.0282
+    },
+    "f1_tolerance": 0.01,
+    "rule": "within F1_TOLERANCE of best val F1 -> lowest val FPR -> simplest",
+    "shipped_default": {
+      "mode": "max",
+      "alpha": 0.5
+    }
+  },
+  "results": [
+    {
+      "method": "rule",
+      "split": "test",
+      "precision": 1.0,
+      "recall": 0.8738,
+      "f1": 0.9326,
+      "fpr": 0.0,
+      "tp": 90,
+      "fp": 0,
+      "fn": 13,
+      "tn": 300,
+      "n": 403
+    },
+    {
+      "method": "ml",
+      "split": "test",
+      "precision": 0.8947,
+      "recall": 0.9903,
+      "f1": 0.9401,
+      "fpr": 0.04,
+      "tp": 102,
+      "fp": 12,
+      "fn": 1,
+      "tn": 288,
+      "n": 403
+    },
+    {
+      "method": "hybrid",
+      "split": "test",
+      "precision": 0.8947,
+      "recall": 0.9903,
+      "f1": 0.9401,
+      "fpr": 0.04,
+      "tp": 102,
+      "fp": 12,
+      "fn": 1,
+      "tn": 288,
+      "n": 403
+    },
+    {
+      "method": "rule",
+      "split": "external",
+      "precision": 1.0,
+      "recall": 0.0833,
+      "f1": 0.1538,
+      "fpr": 0.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 55,
+      "tn": 56,
+      "n": 116
+    },
+    {
+      "method": "ml",
+      "split": "external",
+      "precision": 0.98,
+      "recall": 0.8167,
+      "f1": 0.8909,
+      "fpr": 0.0179,
+      "tp": 49,
+      "fp": 1,
+      "fn": 11,
+      "tn": 55,
+      "n": 116
+    },
+    {
+      "method": "hybrid",
+      "split": "external",
+      "precision": 0.9804,
+      "recall": 0.8333,
+      "f1": 0.9009,
+      "fpr": 0.0179,
+      "tp": 50,
+      "fp": 1,
+      "fn": 10,
+      "tn": 55,
+      "n": 116
+    }
+  ],
+  "per_language": [
+    {
+      "lang": "ko",
+      "precision": 1.0,
+      "recall": 0.9565,
+      "f1": 0.9778,
+      "fpr": 0.0,
+      "tp": 22,
+      "fp": 0,
+      "fn": 1,
+      "tn": 211,
+      "n": 234
+    },
+    {
+      "lang": "en",
+      "precision": 0.8696,
+      "recall": 1.0,
+      "f1": 0.9302,
+      "fpr": 0.1348,
+      "tp": 80,
+      "fp": 12,
+      "fn": 0,
+      "tn": 77,
+      "n": 169
+    }
+  ],
+  "training_data_ablation": [
+    {
+      "training_data": "synthetic",
+      "split": "test",
+      "precision": 1.0,
+      "recall": 0.9903,
+      "f1": 0.9951,
+      "fpr": 0.0,
+      "tp": 102,
+      "fp": 0,
+      "fn": 1,
+      "tn": 300,
+      "n": 403
+    },
+    {
+      "training_data": "synthetic",
+      "split": "external",
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.3333,
+      "fpr": 0.0,
+      "tp": 12,
+      "fp": 0,
+      "fn": 48,
+      "tn": 56,
+      "n": 116
+    },
+    {
+      "training_data": "synthetic+public",
+      "split": "test",
+      "precision": 0.8947,
+      "recall": 0.9903,
+      "f1": 0.9401,
+      "fpr": 0.04,
+      "tp": 102,
+      "fp": 12,
+      "fn": 1,
+      "tn": 288,
+      "n": 403
+    },
+    {
+      "training_data": "synthetic+public",
+      "split": "external",
+      "precision": 0.98,
+      "recall": 0.8167,
+      "f1": 0.8909,
+      "fpr": 0.0179,
+      "tp": 49,
+      "fp": 1,
+      "fn": 11,
+      "tn": 55,
+      "n": 116
+    }
+  ],
+  "ambiguous_false_positive_rate": 0.0667,
+  "ambiguous_n": 15,
+  "passed": true,
+  "hybrid_beats_single": true
+}

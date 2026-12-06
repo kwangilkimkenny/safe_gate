@@ -1,0 +1,12 @@
+{
+  "target_p95_ms": 250.0,
+  "n": 2015,
+  "mean_ms": 1.177,
+  "p50_ms": 1.029,
+  "p95_ms": 1.988,
+  "p99_ms": 2.709,
+  "max_ms": 26.793,
+  "long_text_4000_chars_p95_ms": 16.031,
+  "machine": "Darwin arm64, Python 3.12.13",
+  "passed": true
+}

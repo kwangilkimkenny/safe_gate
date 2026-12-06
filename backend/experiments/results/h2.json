@@ -1,0 +1,80 @@
+{
+  "target_recall": 0.95,
+  "split": "test",
+  "n_sentences": 403,
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 180,
+    "fn": 0,
+    "fp": 0
+  },
+  "by_type": [
+    {
+      "type": "NAME",
+      "support": 40,
+      "tp": 40,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "type": "PHONE",
+      "support": 40,
+      "tp": 40,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "type": "BIRTHDATE",
+      "support": 20,
+      "tp": 20,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "type": "RRN",
+      "support": 20,
+      "tp": 20,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "type": "STUDENT_ID",
+      "support": 20,
+      "tp": 20,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "type": "IP",
+      "support": 20,
+      "tp": 20,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "type": "CARD",
+      "support": 20,
+      "tp": 20,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  ],
+  "missed_examples": [],
+  "passed": true
+}
